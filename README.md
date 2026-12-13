@@ -1,6 +1,6 @@
 # CampusPass – Digital Campus Gate Pass Management System
 
-CampusPass is a web-based campus gate pass management system developed using Python and Django. It simplifies the process of student leave applications, faculty approvals and gate pass verification through QR codes.
+Digital GatePass is a web-based campus gate pass management system developed using Python and Django. It simplifies the process of student leave applications, faculty approvals and gate pass verification through QR codes.
 
 The system provides separate dashboards for students, faculty members, administrators and security personnel, making campus leave management more organized, efficient and secure.
 
